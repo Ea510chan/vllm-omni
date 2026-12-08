@@ -1,0 +1,16 @@
+{
+  "timing": {
+    "dit_forwards": 100,
+    "dit_npu_seconds": 401.6030012207031,
+    "model_load_s": 41.540457,
+    "text_encoder_s": 0.13900200000000001,
+    "denoise_loop_s": 401.969355,
+    "vae_decode_s": 30.082996,
+    "pipeline_forward_s": 432.21779,
+    "generation_request_s": 439.2987,
+    "mp4_export_s": 6.488,
+    "launch_to_mp4_s": 573.4285,
+    "peak_reserved_gib": 25.51,
+    "frames_decoded": 121
+  }
+}

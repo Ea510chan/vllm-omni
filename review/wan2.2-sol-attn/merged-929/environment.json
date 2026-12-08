@@ -1,0 +1,25 @@
+{
+  "omni_commit": "5cdb2dd422b2f4ade84e45efc07b2272bfae1903",
+  "mindiesd_commit": "3ec1e2ba4ddbf35a06c280c3bb3c4829df2d253e",
+  "tested_wheel_sha256": "ffc742eb821085200439cfeb66477a199a39d1051dca130cd107ef18eb19f74e",
+  "timing_fused_binary_sha256": "0c2339c826cfeccf0d9a6d2f62df68869f2acc9eded8cb0684a7718c986479f9",
+  "stats_fused_binary_sha256": "0c2339c826cfeccf0d9a6d2f62df68869f2acc9eded8cb0684a7718c986479f9",
+  "timing_npu": 6,
+  "stats_npu": 1,
+  "tests_per_case": 1,
+  "prompt": "A dynamic cinematic tracking shot of a red sports car accelerating rapidly and drifting around a wet mountain coastal hairpin turn at sunset. As the car enters from the far left, sweeps through the center corner kicking up bright plumes of water spray and tire smoke, and speeds away toward the right into the golden horizon, the camera pans swiftly across glistening asphalt, glowing reflections, cliffside pines, and crashing ocean waves below. Crisp 35mm film grain, vivid motion, natural lighting.",
+  "dense_prefixes": [
+    0,
+    4,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50
+  ]
+}

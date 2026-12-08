@@ -1,0 +1,27 @@
+{
+  "timing": {
+    "dit_forwards": 100,
+    "dit_npu_seconds": 290.18601123046875,
+    "model_load_s": 37.141542,
+    "text_encoder_s": 0.13798100000000002,
+    "denoise_loop_s": 290.56318,
+    "vae_decode_s": 30.146065,
+    "pipeline_forward_s": 320.873307,
+    "generation_request_s": 326.8196,
+    "mp4_export_s": 6.0749,
+    "launch_to_mp4_s": 463.2716,
+    "peak_reserved_gib": 25.5,
+    "frames_decoded": 121
+  },
+  "quality": {
+    "mean_frame_psnr_db": 33.1389564917343,
+    "mean_frame_ssim": 0.9668322205543518,
+    "max_abs_error": 0.953125,
+    "changed_rgb_values": 277171669,
+    "pre_mp4_sha256": [
+      "a7b352f3c26f64b680e9c909ca3009c83057119649e0008ee98048604cebe995",
+      "21f5cba9540225ce81bbff3448c5828707df4efe1b1ab983fd0b3ed521e0c918"
+    ]
+  },
+  "timed_vs_route_rgb24_sha256": "635de52224127bfce4b8381176982108f40e5ae5a68d60097a10736d0bed3e98"
+}
