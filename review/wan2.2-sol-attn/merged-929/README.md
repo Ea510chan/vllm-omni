@@ -57,3 +57,7 @@ All three generated outputs contain 121 frames at 24 fps (5.04 s). [Flash](flash
 | Upstream numerical operator cases | 5 passed |
 
 [Sweep plot](dense-steps.png) · [CSV](results.csv) · [Per-case results](complete.json) · [Environment, prompt and wheel hash](environment.json)
+
+## Final PR head verification
+
+An independent pair of 50-step requests and the functional regression suite ran on the PR candidate. [Timings, quality and test summaries](final-head/verification.json) · [Flash video](final-head/flash.mp4) · [Default Sol video](final-head/d04.mp4)

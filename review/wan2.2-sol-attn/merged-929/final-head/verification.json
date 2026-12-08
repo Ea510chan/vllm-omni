@@ -1,0 +1,55 @@
+{
+  "measured_code": "8e2fe3970e9461ba9b951077573d0768e068f5f4",
+  "timing": {
+    "flash": {
+      "dit_forwards": 100,
+      "dit_npu_seconds": 401.49353125,
+      "model_load_s": 41.103658,
+      "text_encoder_s": 0.13841,
+      "denoise_loop_s": 401.912327,
+      "vae_decode_s": 30.202865,
+      "pipeline_forward_s": 432.285086,
+      "generation_request_s": 437.8334,
+      "mp4_export_s": 6.3875,
+      "launch_to_mp4_s": 568.6812,
+      "peak_reserved_gib": 25.51,
+      "frames_decoded": 121
+    },
+    "d04": {
+      "dit_forwards": 100,
+      "dit_npu_seconds": 230.3609453125,
+      "model_load_s": 36.899783,
+      "text_encoder_s": 0.138463,
+      "denoise_loop_s": 230.72918,
+      "vae_decode_s": 30.168894,
+      "pipeline_forward_s": 261.067105,
+      "generation_request_s": 267.3103,
+      "mp4_export_s": 6.2401,
+      "launch_to_mp4_s": 396.5644,
+      "peak_reserved_gib": 25.49,
+      "frames_decoded": 121
+    }
+  },
+  "quality": {
+    "mean_frame_psnr_db": 21.37272578622009,
+    "mean_frame_ssim": 0.8200328350067139,
+    "max_abs_error": 1.0,
+    "changed_rgb_values": 312888154,
+    "pre_mp4_sha256": [
+      "a7b352f3c26f64b680e9c909ca3009c83057119649e0008ee98048604cebe995",
+      "2f3929c2bbb8ceed5101664c719b2ba5a9778ca6070fb7d6915cadd9a6c51f56"
+    ]
+  },
+  "occupancy_samples": {
+    "flash": 37,
+    "d04": 27
+  },
+  "tests": {
+    "units": "286 passed, 21 warnings in 69.97s (0:01:09)",
+    "sparse": "1 passed, 17 warnings in 104.41s (0:01:44)",
+    "fallback": "1 passed, 17 warnings in 203.92s (0:03:23)"
+  },
+  "changed_file_precommit": "passed",
+  "hardware": "Ascend 910B3, physical card 6",
+  "protocol": "Same 50-step configuration and prompt as the parent benchmark. One warmed request per condition. Records named flash and d04 are explicit Flash and default Sol."
+}
