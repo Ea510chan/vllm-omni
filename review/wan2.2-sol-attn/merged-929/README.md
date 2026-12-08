@@ -43,6 +43,8 @@ Occupancy polling detected other NPU processes during two attempts each at 20 an
 
 These intervals overlap. Request speedup excludes model loading, warm-up and MP4 export. The full-dense run routes all 3,000 self-attention calls through Flash, with zero Morton reorders.
 
+All three generated outputs contain 121 frames at 24 fps (5.04 s). [Flash](flash.mp4) · [Default Sol](d04.mp4) · [Full dense](d50.mp4)
+
 [Frame comparison](frame-comparison.png) · [Videos side by side, Flash left](flash-vs-sol.mp4)
 
 ## Functional validation at the measured integration revision
